@@ -1,0 +1,5 @@
+student_id,student_name,elapsed_time,status
+101,Aarav,00:00:08,ACCEPTED
+101,Aarav,00:00:13,DUPLICATE
+999,UNKNOWN,00:00:18,REJECTED
+102,Diya,00:00:24,ACCEPTED
